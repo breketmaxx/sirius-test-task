@@ -1,0 +1,30 @@
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #fff;
+}
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.chipListWrapper {
+  padding: 24px;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.selectedInfo {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #666;
+}
